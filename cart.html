@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart - Farm Connect</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="bg-gray-100">
+
+  <!-- Main container: full height, centered -->
+  <section class="min-h-screen flex items-center justify-center">
+
+    <!-- Card container -->
+    <div class="bg-white w-[500px] rounded-xl shadow-lg flex flex-col p-6 gap-6">
+
+      <!-- Heading -->
+      <h1 class="text-2xl font-bold text-center">My Cart</h1>
+
+      <!-- Product cards (stacked) -->
+      <div class="flex flex-col gap-4">
+
+        <!-- Product 1 -->
+        <div class="flex gap-4  rounded-md p-2 items-center">
+          <img src="assets/header/tomato.png" alt="Rice" class="w-24 h-24 object-cover rounded-md">
+          <div class="flex flex-col">
+            <p class="font-semibold">Rice Seed</p>
+            <p class="text-sm text-gray-600">RS/55-kg</p>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="flex gap-4 rounded-md p-2 items-center">
+          <img src="assets/header/lemon.png" alt="Rice" class="w-24 h-24 object-cover rounded-md">
+          <div class="flex flex-col">
+            <p class="font-semibold">Rice Seed</p>
+            <p class="text-sm text-gray-600">RS/55-kg</p>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="flex gap-4   rounded-md p-2 items-center">
+          <img src="assets/header/mango.png" alt="Rice" class="w-24 h-24 object-cover rounded-md">
+          <div class="flex flex-col">
+            <p class="font-semibold">Rice Seed</p>
+            <p class="text-sm text-gray-600">RS/55-kg</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Summary -->
+      <div class="flex flex-col gap-2 mt-4 px-2 w-full">
+        <div class="flex justify-between">
+          <span>Subtotal</span>
+          <span>RS/165</span>
+        </div>
+        <div class="flex justify-between">
+          <span>Shipping Charges</span>
+          <span>RS/10</span>
+        </div>
+        <div class="flex justify-between font-bold">
+          <span>Total</span>
+          <span>RS/175</span>
+        </div>
+      </div>
+
+      <!-- Add to Cart / Checkout Button -->
+      <div class="mt-4 flex justify-center">
+        <a href="payment-method.html" class="bg-green-500 text-white px-6 py-3 rounded-md">
+          Checkout
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

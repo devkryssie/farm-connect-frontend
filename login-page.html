@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Farm Connect</title>
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+
+  <body class="bg-gray-100">
+
+    <!-- Centered login container -->
+    <section class="h-screen flex items-center justify-center ">
+      <div class="bg-white rounded-xl shadow-lg w-full max-w-md overflow-hidden">
+
+        <!-- TOP IMAGE -->
+        <img 
+          src="assets/header/all.png" 
+          alt="Farm"
+          class="w-full h-60 object-cover"
+        />
+
+        <!-- CONTENT -->
+        <div class="p-6">
+
+          <!-- LOGIN / SIGN UP TABS -->
+          <div class="flex gap-6 mb-6">
+            <span class="font-semibold border-b-2 border-green-500 pb-1">
+              Login
+            </span>
+            <a href="signup.html" class="text-gray-500 hover:text-green-500">
+              Sign Up
+            </a>
+          </div>
+
+          <!-- EMAIL -->
+          <div class="mb-4">
+            <label class="block text-gray-700 mb-1">Email</label>
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="w-full border border-gray-300 rounded-md p-2"
+            />
+          </div>
+
+          <!-- PASSWORD -->
+          <div class="mb-2">
+            <label class="block text-gray-700 mb-1">Password</label>
+            <input
+              type="password"
+              placeholder="Enter your password"
+              class="w-full border border-gray-300 rounded-md p-2"
+            />
+          </div>
+
+          <!-- FORGOT PASSWORD -->
+          <div class="flex justify-end text-sm mb-4">
+            <a href="forgot-password.html" class="text-green-500 hover:underline">
+              Forgot Password?
+            </a>
+          </div>
+
+          <!-- CONTINUE BUTTON -->
+<a href="home.html"
+   class="w-full block text-center bg-green-500 hover:bg-green-600 text-white font-semibold py-2 rounded-md">
+  Continue
+</a>
+
+
+          <!-- GOOGLE LOGIN -->
+          <button class="w-full border border-gray-300 hover:bg-gray-100 flex items-center justify-center gap-2 py-2 rounded-md mb-6">
+            <img src="assets/google-icon.png" class="w-5 h-5" alt="Google">
+            Sign in with Google
+          </button>
+
+          <!-- DON'T HAVE ACCOUNT -->
+          <p class="text-center text-sm text-gray-600">
+            Dont have an account?
+            <a href="signup.html" class="text-green-500 font-semibold hover:underline">
+              Sign Up
+            </a>
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+  </body>
+</html>

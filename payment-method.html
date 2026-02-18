@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Method - Farm Connect</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="bg-gray-100">
+
+  <!-- Main container: full height, centered -->
+  <section class="min-h-screen flex items-center justify-center">
+
+    <!-- Card container -->
+    <div class="bg-white w-[400px] rounded-xl shadow-lg flex flex-col items-center p-6">
+
+      <!-- Heading -->
+      <h1 class="text-2xl font-bold text-center mb-4">Payment Method</h1>
+
+      <!-- Progress Circles -->
+      <div class="flex gap-10 mb-6">
+        <div class="w-10 h-10 bg-green-500 rounded-full"></div>
+        <div class="w-10 h-10 bg-green-500 rounded-full"></div>
+        <div class="w-10 h-10 bg-green-500 rounded-full"></div>
+      </div>
+
+      <!-- Payment Cards (options) -->
+      <div class="flex justify-between w-full mb-6">
+        <!-- Card 1 -->
+        <div class="flex flex-col items-center  rounded-lg p-4 w-32">
+          <img src="assets/header/Vector (5).png" alt="Card Icon" class="w-12 h-12 mb-2">
+          <p class="text-sm font-semibold">pay pal</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="flex flex-col items-center rounded-lg p-4 w-32">
+          <img src="assets/header/Group 130.png" alt="Card Icon" class="w-12 h-12 mb-2">
+          <p class="text-sm font-semibold">credit Card</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="flex flex-col items-center  rounded-lg p-4 w-32">
+          <img src="assets/header/Group (6).png" alt="Card Icon" class="w-12 h-12 mb-2">
+          <p class="text-sm font-semibold">Apple pay</p>
+        </div>
+      </div>
+
+      <!-- Big Image after cards -->
+      <div class="mb-6 w-full flex justify-center">
+        <img src="assets/header/Subtract.png" alt="Payment Big" class="w-100 h-35 object-cover rounded-lg shadow-md">
+      </div>
+
+      <!-- Card Details Form -->
+      <div class="w-full flex flex-col gap-4">
+
+        <!-- Cardholder Name -->
+        <div class="flex items-center gap-2">
+          <img src="assets/header/Subtract.png" alt="User Icon" class="w-6 h-6">
+          <input type="text" placeholder="Cardholder Name" class="w-full border border-gray-300 rounded-md p-2">
+        </div>
+
+        <!-- Card Number -->
+        <div class="flex items-center gap-2">
+          <img src="assets/header/Subtract.png" alt="Card Number Icon" class="w-6 h-6">
+          <input type="text" placeholder="Card Number" class="w-full border border-gray-300 rounded-md p-2">
+        </div>
+
+        <!-- Expiry Month/Year -->
+        <div class="flex items-center gap-2">
+          <img src="assets/header/Subtract.png" alt="Month/Year Icon" class="w-6 h-6">
+          <input type="text" placeholder="MM/YY" class="w-full border border-gray-300 rounded-md p-2">
+        </div>
+
+      </div>
+
+      <!-- Make Payment Button -->
+      <a href="order-success.html" class="mt-6 bg-green-500 text-white font-semibold px-6 py-3 rounded-md w-full">
+        Make Payment
+      </a>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
